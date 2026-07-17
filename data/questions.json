@@ -259,7 +259,7 @@
       },
       "B": {
         "en": "Data augmentation by using an Amazon Bedrock knowledge base",
-        "zh": "利用Amazon Bedrock 知识库进行数据增强"
+        "zh": "利用Amazon Bedrock Knowledge Bases进行数据增强"
       },
       "C": {
         "en": "Image recognition by using Amazon Rekognition",
@@ -425,7 +425,7 @@
     "answer": "A",
     "question": {
       "en": "A financial institution is using Amazon Bedrock to develop an AI application. The application is hosted in a\nVPC. To meet regulatory compliance standards, the VPC is not allowed access to any internet traffic.\nWhich AWS service or feature will meet these requirements?",
-      "zh": "一家金融机构正在使用Amazon Bedrock 开发一款人工智能应用程序。该应用程序托管在虚拟私有云（VPC）\n中。为满足监管合规标准，该 VPC 不允许访问任何互联网流量。\n哪个 AWS 服务或功能能满足这些要求？"
+      "zh": "一家金融机构正在使用Amazon Bedrock 开发一款人工智能应用程序。该应用程序托管在Virtual Private Cloud（VPC）\n中。为满足监管合规标准，该 VPC 不允许访问任何互联网流量。\n哪个 AWS 服务或功能能满足这些要求？"
     },
     "options": {
       "A": {
@@ -451,7 +451,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAWS PrivateLink allows secure, private connectivity between VPCs and AWS services without needing\ninternet access, making it suitable for meeting regulatory compliance standards. The other options either\ndo not provide private connectivity or require internet access.",
-      "zh": "AWS PrivateLink 可在虚拟私有云（VPC）与 AWS 服务之间实现安全、私密的连接，无需互联网访问，因\n此非常适合满足合规性标准。其他选项要么无法提供私密连接，要么需要互联网访问。"
+      "zh": "AWS PrivateLink 可在Virtual Private Cloud（VPC）与 AWS 服务之间实现安全、私密的连接，无需互联网访问，因\n此非常适合满足合规性标准。其他选项要么无法提供私密连接，要么需要互联网访问。"
     }
   },
   {
@@ -635,7 +635,7 @@
     "answer": "A",
     "question": {
       "en": "A company uses a foundation model (FM) from Amazon Bedrock for an AI search tool. The company\nwants to fine-tune the model to be more accurate by using the company's data.\nWhich strategy will successfully fine-tune the model?",
-      "zh": "一家公司使用Amazon Bedrock 提供的基础模型（FM）来开发一款人工智能搜索工具。该公司希望利用\n自身数据对模型进行微调，以提高其准确性。\n哪种策略能成功地微调模型？"
+      "zh": "一家公司使用Amazon Bedrock 提供的基础模型（FM）来开发一款人工Kendra工具。该公司希望利用\n自身数据对模型进行微调，以提高其准确性。\n哪种策略能成功地微调模型？"
     },
     "options": {
       "A": {
@@ -880,7 +880,7 @@
     "answer": "B",
     "question": {
       "en": "A security company is using Amazon Bedrock to run foundation models (FMs). The company wants to\nensure that only authorized users invoke the models. The company needs to identify any unauthorized\naccess attempts to set appropriate AWS Identity and Access Management (IAM) policies and roles for\nfuture iterations of the FMs.\nWhich AWS service should the company use to identify unauthorized users that are trying to access\nAmazon Bedrock?",
-      "zh": "一家安保公司正在使用Amazon Bedrock 运行基础模型（FMs）。该公司希望确保只有授权用户才能调\n用这些模型。公司需要识别任何未经授权的访问尝试，以便为未来基础模型的迭代设置适当的 AWS \n身份和访问管理（IAM）策略及角色。\n该公司应使用哪项 AWS 服务来识别试图访问 Amazon Bedrock 的未经授权的用户？"
+      "zh": "一家安保公司正在使用Amazon Bedrock 运行基础模型（FMs）。该公司希望确保只有授权用户才能调\n用这些模型。公司需要识别任何未经授权的访问尝试，以便为未来基础模型的迭代设置适当的 AWS \nIdentity and Access Management（IAM）策略及角色。\n该公司应使用哪项 AWS 服务来识别试图访问 Amazon Bedrock 的未经授权的用户？"
     },
     "options": {
       "A": {
@@ -1165,15 +1165,15 @@
     "options": {
       "A": {
         "en": "Configure AWS Identity and Access Management (IAM) roles and policies by using least privilege access.",
-        "zh": "使用最小权限访问原则配置 AWS 身份和访问管理（IAM）角色和策略。"
+        "zh": "使用最小权限访问原则配置 AWS Identity and Access Management（IAM）角色和策略。"
       },
       "B": {
         "en": "Enable AWS Audit Manager for automatic model evaluation jobs.",
-        "zh": "启用 AWS 审计管理器以自动执行模型评估任务。"
+        "zh": "启用 AWS 审计管理器以自动执行Model Evaluation任务。"
       },
       "C": {
         "en": "Enable Amazon Bedrock automatic model evaluation jobs.",
-        "zh": "启用 Amazon Bedrock 自动模型评估任务。"
+        "zh": "启用 Amazon Bedrock 自动Model Evaluation任务。"
       },
       "D": {
         "en": "Use Amazon CloudWatch Logs to make models explainable and to monitor for bias.",
@@ -1313,7 +1313,7 @@
       },
       "C": {
         "en": "Create an Amazon Bedrock knowledge base.",
-        "zh": "创建一个Amazon Bedrock 知识库。"
+        "zh": "创建一个Amazon Bedrock Knowledge Bases。"
       },
       "D": {
         "en": "Enable model invocation logging.",
@@ -1326,7 +1326,7 @@
     },
     "explanation": {
       "en": "Explanation:\nCreating an Amazon Bedrock knowledge base allows the company to supplement the foundation model\nwith relevant data from their private data sources. This ensures that the model has access to the\nadditional, context-specific information needed. The other options do not directly address supplementing\nthe model with private data.",
-      "zh": "创建Amazon Bedrock 知识库使该公司能够用其私有数据源中的相关数据来补充基础模型。这确保了模\n型能够获取所需的额外特定上下文信息。其他选项并未直接涉及用私有数据来补充模型。"
+      "zh": "创建Amazon Bedrock Knowledge Bases使该公司能够用其私有数据源中的相关数据来补充基础模型。这确保了模\n型能够获取所需的额外特定上下文信息。其他选项并未直接涉及用私有数据来补充模型。"
     }
   },
   {
@@ -1554,7 +1554,7 @@
     "options": {
       "A": {
         "en": "Amazon Lex",
-        "zh": "Amazon莱克斯"
+        "zh": "AmazonLex"
       },
       "B": {
         "en": "Amazon Comprehend",
@@ -1562,7 +1562,7 @@
       },
       "C": {
         "en": "Amazon Polly",
-        "zh": "Amazon波利（Amazon Polly）"
+        "zh": "AmazonPolly（Amazon Polly）"
       },
       "D": {
         "en": "Amazon Bedrock",
@@ -1605,7 +1605,7 @@
       },
       "D": {
         "en": "Upload PDF documents to an Amazon Bedrock knowledge base. Use the knowledge base to provide context when users submit prompts to Amazon Bedrock.",
-        "zh": "将 PDF 文档上传至Amazon Bedrock 知识库。当用户向Amazon Bedrock 提交提示时，使用该知识库提供 上下文信息。"
+        "zh": "将 PDF 文档上传至Amazon Bedrock Knowledge Bases。当用户向Amazon Bedrock 提交提示时，使用该Knowledge Bases提供 上下文信息。"
       }
     },
     "section": {
@@ -1614,7 +1614,7 @@
     },
     "explanation": {
       "en": "Explanation:\nUsing an Amazon Bedrock knowledge base allows the model to efficiently access relevant information\nfrom the PDF manuals when needed, reducing the cost compared to continuously fine-tuning a model or\nproviding all PDFs as context in each prompt. This approach ensures that only necessary context is\nprovided, making it cost-effective.",
-      "zh": "使用Amazon Bedrock 知识库能让模型在需要时高效地从 PDF 手册中获取相关信息，与持续微调模型或\n在每次提示中都提供所有 PDF 作为上下文相比，这种方式降低了成本。这种方法确保只提供必要的上\n下文，从而具有成本效益。"
+      "zh": "使用Amazon Bedrock Knowledge Bases能让模型在需要时高效地从 PDF 手册中获取相关信息，与持续微调模型或\n在每次提示中都提供所有 PDF 作为上下文相比，这种方式降低了成本。这种方法确保只提供必要的上\n下文，从而具有成本效益。"
     }
   },
   {
@@ -1885,7 +1885,7 @@
       },
       "C": {
         "en": "Guardrails for Amazon Bedrock",
-        "zh": "Amazon Bedrock 的防护栏"
+        "zh": "Amazon Bedrock 的防Guardrails"
       },
       "D": {
         "en": "Agents for Amazon Bedrock",
@@ -1898,7 +1898,7 @@
     },
     "explanation": {
       "en": "Explanation:\nGuardrails for Amazon Bedrock can help ensure that the output generated by Amazon Bedrock is\nappropriate for children. Guardrails are used to apply content moderation, guidelines, and ensure safety by\nfiltering potentially harmful or inappropriate content, which is essential when building an interactive\napplication for children.",
-      "zh": "Amazon Bedrock 的防护栏可帮助确保由Amazon Bedrock 生成的内容适合儿童。防护栏用于实施内容审核、遵\n循相关准则，并通过过滤潜在有害或不适当的内容来保障安全，这对于为儿童开发互动应用程序至关重要。"
+      "zh": "Amazon Bedrock 的防Guardrails可帮助确保由Amazon Bedrock 生成的内容适合儿童。防Guardrails用于实施内容审核、遵\n循相关准则，并通过过滤潜在有害或不适当的内容来保障安全，这对于为儿童开发互动应用程序至关重要。"
     }
   },
   {
@@ -2340,7 +2340,7 @@
       },
       "C": {
         "en": "Use Guardrails for Amazon Bedrock to filter content. Set up Amazon CloudWatch alarms for notification of policy violations.",
-        "zh": "使用Amazon Bedrock 的防护栏来过滤内容。设置Amazon CloudWatch 警报以通知策略违规 情况。"
+        "zh": "使用Amazon Bedrock 的防Guardrails来过滤内容。设置Amazon CloudWatch 警报以通知策略违规 情况。"
       },
       "D": {
         "en": "Implement Amazon SageMaker Model Monitor to detect data drift and receive alerts when model quality degrades.",
@@ -2353,7 +2353,7 @@
     },
     "explanation": {
       "en": "Explanation:\nGuardrails for Amazon Bedrock can be used to filter content and ensure that personal patient information\nis not included in model responses. Setting up Amazon CloudWatch alarms allows the company to receive\nnotifications when policy violations occur. The other options are not specifically designed for filtering model\noutput and monitoring policy compliance.",
-      "zh": "Amazon Bedrock 的防护栏可用于筛选内容，确保模型响应中不包含个人患者信息。设置Amazon \nCloudWatch 警报可让公司收到政策违规的通知。其他选项并非专门用于筛选模型输出和监控政策合规\n性。"
+      "zh": "Amazon Bedrock 的防Guardrails可用于筛选内容，确保模型响应中不包含个人患者信息。设置Amazon \nCloudWatch 警报可让公司收到政策违规的通知。其他选项并非专门用于筛选模型输出和监控政策合规\n性。"
     }
   },
   {
@@ -2472,7 +2472,7 @@
     "options": {
       "A": {
         "en": "Include fairness metrics for model evaluation.",
-        "zh": "在模型评估中纳入公平性指标。"
+        "zh": "在Model Evaluation中纳入公平性指标。"
       },
       "B": {
         "en": "Adjust the temperature parameter of the model.",
@@ -2497,7 +2497,7 @@
     },
     "explanation": {
       "en": "Explanation:\nInclude fairness metrics for model evaluation: Fairness metrics help ensure that the LLM is unbiased\nand treats all cases equitably, which is essential for responsible AI use.\nModify the training data to mitigate bias: Adjusting the training data helps reduce any inherent bias that\nmight exist, contributing to a more fair and responsible LLM.\nThe other options are related to general model optimization but do not directly address responsible AI\npractices regarding potential harms like bias and fairness.",
-      "zh": "在模型评估中纳入公平性指标：公平性指标有助于确保大型语言模型不存在偏见，并公平对待所有情\n况，这对于负责任地使用人工智能至关重要。 \n修改训练数据以减轻偏差：调整训练数据有助于减少任何固有的偏差。\n可能会存在，有助于打造一个更公平、更负责任的语言模型。\n其他选项涉及的是通用模型优化，但并未直接针对有关潜在危害（如偏见和公平性）的负责任的人工\n智能实践。"
+      "zh": "在Model Evaluation中纳入公平性指标：公平性指标有助于确保大型语言模型不存在偏见，并公平对待所有情\n况，这对于负责任地使用人工智能至关重要。 \n修改训练数据以减轻偏差：调整训练数据有助于减少任何固有的偏差。\n可能会存在，有助于打造一个更公平、更负责任的语言模型。\n其他选项涉及的是通用模型优化，但并未直接针对有关潜在危害（如偏见和公平性）的负责任的人工\n智能实践。"
     }
   },
   {
@@ -2733,7 +2733,7 @@
       },
       "D": {
         "en": "Encrypt the confidential data in the custom model by using AWS Key Management Service (AWS KMS).",
-        "zh": "使用 AWS 密钥管理服务（AWS KMS）对自定义模型中的机密数据进行加密。"
+        "zh": "使用 AWS Key Management Service（AWS KMS）对自定义模型中的机密数据进行加密。"
       }
     },
     "section": {
@@ -2751,7 +2751,7 @@
     "answer": "A",
     "question": {
       "en": "A company has built a solution by using generative AI. The solution uses large language models (LLMs) to\ntranslate training manuals from English into other languages. The company wants to evaluate the\naccuracy of the solution by examining the text generated for the manuals.\nWhich model evaluation strategy meets these requirements?",
-      "zh": "一家公司利用生成式人工智能构建了一个解决方案。该方案使用大型语言模型（LLM）将培训手册从英\n语翻译成其他语言。该公司希望通过检查生成的手册文本来评估该解决方案的准确性。\n哪种模型评估策略能满足这些要求？"
+      "zh": "一家公司利用生成式人工智能构建了一个解决方案。该方案使用大型语言模型（LLM）将培训手册从英\n语翻译成其他语言。该公司希望通过检查生成的手册文本来评估该解决方案的准确性。\n哪种Model Evaluation策略能满足这些要求？"
     },
     "options": {
       "A": {
@@ -2970,7 +2970,7 @@
       },
       "B": {
         "en": "Amazon Elastic Block Store (Amazon EBS)",
-        "zh": "Amazon弹性块存储（Amazon EBS）"
+        "zh": "AmazonElastic Block Store（Amazon EBS）"
       },
       "C": {
         "en": "Amazon Elastic File System (Amazon EFS)",
@@ -3075,7 +3075,7 @@
       },
       "B": {
         "en": "Automatic model evaluation",
-        "zh": "自动模型评估"
+        "zh": "自动Model Evaluation"
       },
       "C": {
         "en": "Model evaluation with human workers",
@@ -3092,7 +3092,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAutomatic model evaluation is the strategy that allows the company to evaluate the LLMs with the least\noperational overhead. This method leverages automated tools and processes to assess the toxicity or\nquality of the generated output without the need for manual intervention or crowd-sourced input. By using\npre-built evaluation metrics or toxicity detection models, the company can quickly and efficiently evaluate\nmultiple models without the complexity and time required for human evaluations.",
-      "zh": "自动模型评估是一种策略，能让公司以最低的操作成本来评估大型语言模型。这种方法利用自动化工具和\n流程来评估生成输出的毒性或质量，无需人工干预或众包输入。通过使用预先构建的评估指标或毒性检测\n模型，公司能够快速高效地评估多个模型，而无需人工评估所需的复杂性和时间。"
+      "zh": "自动Model Evaluation是一种策略，能让公司以最低的操作成本来评估大型语言模型。这种方法利用自动化工具和\n流程来评估生成输出的毒性或质量，无需人工干预或众包输入。通过使用预先构建的评估指标或毒性检测\n模型，公司能够快速高效地评估多个模型，而无需人工评估所需的复杂性和时间。"
     }
   },
   {
@@ -3153,7 +3153,7 @@
       },
       "D": {
         "en": "Associate appropriate AWS Identity and Access Management (IAM) roles with the SageMaker jobs.",
-        "zh": "为 SageMaker 作业关联适当的 AWS 身份和访问管理（IAM）角色。"
+        "zh": "为 SageMaker 作业关联适当的 AWS Identity and Access Management（IAM）角色。"
       }
     },
     "section": {
@@ -3416,7 +3416,7 @@
     "answer": "C",
     "question": {
       "en": "A company wants to implement a large language model (LLM) based chatbot to provide customer service\nagents with real-time contextual responses to customers' inquiries. The company will use the company's\npolicies as the knowledge base.\n Which solution will meet these requirements MOST cost-effectively?",
-      "zh": "一家公司希望部署一个基于大型语言模型（LLM）的聊天机器人，为客服人员提供针对客户咨询的实时上\n下文回应。该公司将使用公司的政策作为知识库。\n哪种解决方案能以最经济高效的方式满足这些要求？"
+      "zh": "一家公司希望部署一个基于大型语言模型（LLM）的聊天机器人，为客服人员提供针对客户咨询的实时上\n下文回应。该公司将使用公司的政策作为Knowledge Bases。\n哪种解决方案能以最经济高效的方式满足这些要求？"
     },
     "options": {
       "A": {
@@ -3556,7 +3556,7 @@
     "answer": "C",
     "question": {
       "en": "A company has developed a generative text summarization model by using Amazon Bedrock. The\ncompany will use Amazon Bedrock automatic model evaluation capabilities.\n Which metric should the company use to evaluate the accuracy of the model?",
-      "zh": "一家公司利用Amazon Bedrock 开发了一种生成式文本摘要模型。该公司将使用Amazon Bedrock 的自\n动模型评估功能。\n公司应该使用哪个指标来评估模型的准确性？"
+      "zh": "一家公司利用Amazon Bedrock 开发了一种生成式文本摘要模型。该公司将使用Amazon Bedrock 的自\n动Model Evaluation功能。\n公司应该使用哪个指标来评估模型的准确性？"
     },
     "options": {
       "A": {
@@ -3631,7 +3631,7 @@
     "options": {
       "A": {
         "en": "AWS Key Management Service (AWS KMS)",
-        "zh": "Amazon网络服务密钥管理服务（AWS KMS）"
+        "zh": "Amazon网络服务Key Management Service（AWS KMS）"
       },
       "B": {
         "en": "Amazon Inspector",
@@ -3643,7 +3643,7 @@
       },
       "D": {
         "en": "AWS Secrets Manager",
-        "zh": "AWS 密钥管理器"
+        "zh": "AWS Key Management Service"
       }
     },
     "section": {
@@ -3652,7 +3652,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAWS Key Management Service (AWS KMS) is a fully managed service that allows you to create and\ncontrol encryption keys used to encrypt your data. It is ideal for scenarios like this, where a company\nwants to use a custom, company-managed encryption key to protect model artifacts. AWS KMS allows you\nto securely manage keys for encrypting and decrypting data, and it integrates with various AWS services,\nincluding Amazon Bedrock.\nAWS KMS provides centralized key management, and it is designed for use cases that involve encrypting\nboth data and artifacts, such as model customization jobs.",
-      "zh": "AWS 密钥管理服务（AWS KMS）是一项完全托管的服务，可让您创建和控制用于加密数据的加密密钥。\n对于公司希望使用自定义的、由公司管理的加密密钥来保护模型资产的场景，它非常理想。AWS KMS 允\n许您安全地管理用于加密和解密数据的密钥，并且它与包括 Amazon Bedrock 在内的多种 AWS 服务集成。\nAWS KMS 提供集中式密钥管理，专为涉及加密数据和工件（例如模型定制任务）的用例而设计。"
+      "zh": "AWS Key Management Service（AWS KMS）是一项完全托管的服务，可让您创建和控制用于加密数据的加密密钥。\n对于公司希望使用自定义的、由公司管理的加密密钥来保护模型资产的场景，它非常理想。AWS KMS 允\n许您安全地管理用于加密和解密数据的密钥，并且它与包括 Amazon Bedrock 在内的多种 AWS 服务集成。\nAWS KMS 提供集中式密钥管理，专为涉及加密数据和工件（例如模型定制任务）的用例而设计。"
     }
   },
   {
@@ -3841,15 +3841,15 @@
     "options": {
       "A": {
         "en": "Amazon Athena",
-        "zh": "Amazon雅典娜"
+        "zh": "AmazonAthena"
       },
       "B": {
         "en": "Amazon Aurora PostgreSQL",
-        "zh": "Amazon奥罗拉 PostgreSQL"
+        "zh": "AmazonAurora PostgreSQL"
       },
       "C": {
         "en": "Amazon Redshift",
-        "zh": "Amazon红移（Amazon Redshift）"
+        "zh": "AmazonRedshift（Amazon Redshift）"
       },
       "D": {
         "en": "Amazon EMR",
@@ -3862,7 +3862,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Aurora PostgreSQL is a relational database service that supports a wide range of applications,\nincluding those that require vector-based operations. Specifically, Aurora PostgreSQL can be extended\nwith vector search capabilities using extensions like pgvector. This extension allows you to store, index,\nand query vector embeddings from generative AI models, making it well-suited for the company's needs to\nstore and query embeddings as vectors.\npgvector is an extension for PostgreSQL that provides efficient similarity search for vector data, which is\nideal for storing and querying embeddings.",
-      "zh": "Amazon Aurora PostgreSQL 是一种关系型数据库服务，支持广泛的应用程序，包括那些需要基于向量的操\n作的应用程序。具体而言，Aurora PostgreSQL 可以通过诸如 pgvector 这样的扩展来增强向量搜索功能。此\n扩展允许您存储、索引和查询来自生成式 AI 模型的向量嵌入，使其非常适合该公司存储和查询向量嵌入的\n需求。\npgvector 是 PostgreSQL 的一个扩展，它为向量数据提供了高效的相似性搜索功能，非常适合用于存储和查\n询嵌入式数据。"
+      "zh": "Amazon Aurora PostgreSQL 是一种Relational Database Service，支持广泛的应用程序，包括那些需要基于向量的操\n作的应用程序。具体而言，Aurora PostgreSQL 可以通过诸如 pgvector 这样的扩展来增强向量搜索功能。此\n扩展允许您存储、索引和查询来自生成式 AI 模型的向量嵌入，使其非常适合该公司存储和查询向量嵌入的\n需求。\npgvector 是 PostgreSQL 的一个扩展，它为向量数据提供了高效的相似性搜索功能，非常适合用于存储和查\n询嵌入式数据。"
     }
   },
   {
@@ -4160,11 +4160,11 @@
       },
       "B": {
         "en": "Use Agents for Amazon Bedrock with Amazon Bedrock knowledge bases to build the application.",
-        "zh": "使用 Amazon Bedrock 代理和 Amazon Bedrock 知识库来构建应用程序。"
+        "zh": "使用 Amazon Bedrock 代理和 Amazon Bedrock Knowledge Bases来构建应用程序。"
       },
       "C": {
         "en": "Use Amazon Personalize with Amazon Bedrock knowledge bases to build the application.",
-        "zh": "使用Amazon Bedrock 知识库与Amazon个性化服务来构建应用程序。"
+        "zh": "使用Amazon Bedrock Knowledge Bases与Amazon个性化服务来构建应用程序。"
       },
       "D": {
         "en": "Use Amazon SageMaker to build the application by training a new ML model.",
@@ -4177,7 +4177,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Bedrock is a service that allows you to build AI-powered applications using foundation models\n(FMs) without managing infrastructure. Agents for Amazon Bedrock allows you to create intelligent\nagents that can help users interact with data and perform tasks such as checking open customer claims,\nidentifying claim details, and accessing relevant documents.\nBy using Amazon Bedrock knowledge bases, the AI agent can access relevant information (e.g., details\nabout claims, documents, or customer data) in real time, and provide precise, context-driven answers\nbased on the claim-related data stored in the knowledge base.\nAgents for Amazon Bedrock can help automate interactions by understanding and responding to\nnatural language queries, making it a good fit for this use case.\nAmazon Bedrock knowledge bases enable the system to access stored information, documents, and\ndetails for specific claims efficiently.",
-      "zh": "Amazon Bedrock 是一项服务，可让您使用基础模型（FMs）构建 AI 驱动的应用程序，而无需管理基础设\n施。Amazon Bedrock 代理允许您创建智能代理，帮助用户与数据交互并执行诸如检查未决客户索赔、识\n别索赔详情以及访问相关文档等任务。\n通过使用Amazon Bedrock 知识库，AI 代理可以访问相关信息（例如，详情）\n能够实时处理有关索赔、文件或客户数据的查询，并根据知识库中存储的与索赔相关的数据提供精确、\n基于上下文的答案。\nAmazon Bedrock 的代理能够通过理解并回应自然语言查询来帮助实现交互自动化，因此非常适合这\n种用例。\nAmazon Bedrock 知识库使系统能够高效地访问存储的信息、文档以及特定索赔的详细资料。"
+      "zh": "Amazon Bedrock 是一项服务，可让您使用基础模型（FMs）构建 AI 驱动的应用程序，而无需管理基础设\n施。Amazon Bedrock 代理允许您创建智能代理，帮助用户与数据交互并执行诸如检查未决客户索赔、识\n别索赔详情以及访问相关文档等任务。\n通过使用Amazon Bedrock Knowledge Bases，AI 代理可以访问相关信息（例如，详情）\n能够实时处理有关索赔、文件或客户数据的查询，并根据Knowledge Bases中存储的与索赔相关的数据提供精确、\n基于上下文的答案。\nAmazon Bedrock 的代理能够通过理解并回应自然语言查询来帮助实现交互自动化，因此非常适合这\n种用例。\nAmazon Bedrock Knowledge Bases使系统能够高效地访问存储的信息、文档以及特定索赔的详细资料。"
     }
   },
   {
@@ -4335,7 +4335,7 @@
       },
       "B": {
         "en": "Amazon CloudWatch",
-        "zh": "Amazon云监控（Amazon CloudWatch）"
+        "zh": "AmazonCloudWatch（Amazon CloudWatch）"
       },
       "C": {
         "en": "AWS Audit Manager",
@@ -4440,7 +4440,7 @@
     "options": {
       "A": {
         "en": "Amazon CloudWatch",
-        "zh": "Amazon云监控（Amazon CloudWatch）"
+        "zh": "AmazonCloudWatch（Amazon CloudWatch）"
       },
       "B": {
         "en": "AWS CloudTrail",
@@ -5047,7 +5047,7 @@
       },
       "D": {
         "en": "Amazon CloudWatch",
-        "zh": "Amazon云监控服务（Amazon CloudWatch）"
+        "zh": "AmazonCloudWatch服务（Amazon CloudWatch）"
       },
       "E": {
         "en": "AWS CloudTrail",
@@ -5226,7 +5226,7 @@
       },
       "D": {
         "en": "Amazon Polly",
-        "zh": "Amazon波利（Amazon Polly）"
+        "zh": "AmazonPolly（Amazon Polly）"
       }
     },
     "section": {
@@ -5419,7 +5419,7 @@
     "answer": "B",
     "question": {
       "en": "An airline company wants to build a conversational AI assistant to answer customer questions about flight\nschedules, booking, and payments. The company wants to use large language models (LLMs) and a\nknowledge base to create a text-based chatbot interface.\nWhich solution will meet these requirements with the LEAST development effort?",
-      "zh": "一家航空公司希望打造一个对话式人工智能助手，以回答客户有关航班时刻表、预订和支付方面的问题。\n该公司打算利用大型语言模型（LLM）和知识库来创建一个基于文本的聊天机器人界面。\n哪种解决方案能以最少的开发工作量满足这些要求？"
+      "zh": "一家航空公司希望打造一个对话式人工智能助手，以回答客户有关航班时刻表、预订和支付方面的问题。\n该公司打算利用大型语言模型（LLM）和Knowledge Bases来创建一个基于文本的聊天机器人界面。\n哪种解决方案能以最少的开发工作量满足这些要求？"
     },
     "options": {
       "A": {
@@ -5445,7 +5445,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Bedrock allows quick integration of large language models with a knowledge base using RAG\narchitecture, enabling accurate and dynamic responses based on up-to-date information. This approach\nrequires minimal development effort while leveraging powerful generative capabilities.",
-      "zh": "Amazon Bedrock 支持通过 RAG 架构将大型语言模型与知识库快速集成，从而能够基于最新信息提供\n准确且动态的响应。这种方法只需极少的开发工作，同时又能充分利用强大的生成能力。"
+      "zh": "Amazon Bedrock 支持通过 RAG 架构将大型语言模型与Knowledge Bases快速集成，从而能够基于最新信息提供\n准确且动态的响应。这种方法只需极少的开发工作，同时又能充分利用强大的生成能力。"
     }
   },
   {
@@ -5559,7 +5559,7 @@
     "answer": "AC",
     "question": {
       "en": "A company uses Amazon Bedrock for its generative AI application. The company wants to use Amazon\nBedrock Guardrails to detect and filter harmful user inputs and model-generated outputs.\nWhich content categories can the guardrails filter? (Choose two.)",
-      "zh": "一家公司将其生成式人工智能应用部署在Amazon Bedrock 上。该公司希望使用Amazon Bedrock 安全防护\n功能来检测和过滤有害的用户输入以及模型生成的输出。\n防护栏可以过滤哪些内容类别？（选择两项。）"
+      "zh": "一家公司将其生成式人工智能应用部署在Amazon Bedrock 上。该公司希望使用Amazon Bedrock 安全防护\n功能来检测和过滤有害的用户输入以及模型生成的输出。\n防Guardrails可以过滤哪些内容类别？（选择两项。）"
     },
     "options": {
       "A": {
@@ -5589,7 +5589,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Bedrock Guardrails provide configurable content filters to detect and block harmful content in\ngenerative AI applications. Specifically, they include filters for categories such as Hate and Violence,\namong others. These filters can be applied to both user inputs and model-generated outputs to ensure that\nthe AI application adheres to responsible AI practices and organizational policies.",
-      "zh": "Amazon Bedrock 安全护栏提供可配置的内容过滤器，用于检测和阻止生成式人工智能应用程序中的有害内容。\n具体而言，这些过滤器涵盖仇恨和暴力等类别。这些过滤器可应用于用户输入和模型生成的输出，以确保人\n工智能应用程序遵循负责任的人工智能实践和组织政策。"
+      "zh": "Amazon Bedrock 安全Guardrails提供可配置的内容过滤器，用于检测和阻止生成式人工智能应用程序中的有害内容。\n具体而言，这些过滤器涵盖仇恨和暴力等类别。这些过滤器可应用于用户输入和模型生成的输出，以确保人\n工智能应用程序遵循负责任的人工智能实践和组织政策。"
     }
   },
   {
@@ -5908,7 +5908,7 @@
     },
     "explanation": {
       "en": "Explanation:\nThe Denied topics guardrail lets you define high-level categories (such as politics) that the model must\navoid. Bedrock enforces these rules during generation, filtering out any content related to politically\ninfluenced ideas.",
-      "zh": "“被拒绝的主题”防护栏功能允许您定义模型必须避开的高级别类别（例如政治）。Bedrock 在生成内\n容时会强制执行这些规则，过滤掉任何与政治相关的内容。"
+      "zh": "“被拒绝的主题”防Guardrails功能允许您定义模型必须避开的高级别类别（例如政治）。Bedrock 在生成内\n容时会强制执行这些规则，过滤掉任何与政治相关的内容。"
     }
   },
   {
@@ -6136,7 +6136,7 @@
       },
       "B": {
         "en": "Create a guardrail for the agent that includes the examples.",
-        "zh": "为代理创建一个包含示例的防护栏。"
+        "zh": "为代理创建一个包含示例的防Guardrails。"
       },
       "C": {
         "en": "Use Amazon SageMaker Ground Truth to label the examples.",
@@ -6346,7 +6346,7 @@
       },
       "B": {
         "en": "Amazon Polly",
-        "zh": "Amazon波利（Amazon Polly）"
+        "zh": "AmazonPolly（Amazon Polly）"
       },
       "C": {
         "en": "Amazon Rekognition",
@@ -6455,7 +6455,7 @@
       },
       "C": {
         "en": "Use AWS PrivateLink and a VPC.",
-        "zh": "使用 AWS PrivateLink 和虚拟私有云（VPC）。"
+        "zh": "使用 AWS PrivateLink 和Virtual Private Cloud（VPC）。"
       },
       "D": {
         "en": "Host the Amazon Bedrock API on premises.",
@@ -6494,7 +6494,7 @@
       },
       "C": {
         "en": "AWS Secrets Manager",
-        "zh": "AWS 密钥管理服务"
+        "zh": "AWS Key Management Service"
       },
       "D": {
         "en": "AWS Config",
@@ -6521,7 +6521,7 @@
     "options": {
       "A": {
         "en": "Guardrails for Amazon Bedrock",
-        "zh": "Amazon Bedrock 的防护栏"
+        "zh": "Amazon Bedrock 的防Guardrails"
       },
       "B": {
         "en": "Amazon Inspector",
@@ -6542,7 +6542,7 @@
     },
     "explanation": {
       "en": "Explanation:\nGuardrails for Amazon Bedrock let you define and enforce safety, compliance, and bias controls on\ngenerative AI workloads. By embedding these guardrails into your application, you can ensure that patient-\nfacing responses meet medical accuracy, privacy, and regulatory requirements without having to build\ncustom monitoring or filtering pipelines yourself.",
-      "zh": "Amazon Bedrock 的防护栏功能可让您定义并实施生成式 AI 工作负载的安全性、合规性和偏见控制。通过将\n这些防护栏嵌入您的应用程序，您可以确保面向患者的响应符合医疗准确性、隐私和监管要求，而无需自行\n构建定制的监控或过滤管道。"
+      "zh": "Amazon Bedrock 的防Guardrails功能可让您定义并实施生成式 AI 工作负载的安全性、合规性和偏见控制。通过将\n这些防Guardrails嵌入您的应用程序，您可以确保面向患者的响应符合医疗准确性、隐私和监管要求，而无需自行\n构建定制的监控或过滤管道。"
     }
   },
   {
@@ -7116,7 +7116,7 @@
     "options": {
       "A": {
         "en": "Use AWS Identity and Access Management (IAM) policies to restrict model access.",
-        "zh": "使用 AWS 身份和访问管理（IAM）策略来限制模型访问权限。"
+        "zh": "使用 AWS Identity and Access Management（IAM）策略来限制模型访问权限。"
       },
       "B": {
         "en": "Use AWS Security Token Service (AWS STS) to generate temporary credentials for model use.",
@@ -7124,7 +7124,7 @@
       },
       "C": {
         "en": "Use AWS Identity and Access Management (IAM) service roles to restrict model subscription.",
-        "zh": "使用 AWS 身份和访问管理（IAM）服务角色来限制模型订阅。"
+        "zh": "使用 AWS Identity and Access Management（IAM）服务角色来限制模型订阅。"
       },
       "D": {
         "en": "Use Amazon Inspector to monitor model access.",
@@ -7400,7 +7400,7 @@
       },
       "B": {
         "en": "Amazon Polly",
-        "zh": "Amazon波利（Amazon Polly）"
+        "zh": "AmazonPolly（Amazon Polly）"
       },
       "C": {
         "en": "Amazon Transcribe",
@@ -7680,7 +7680,7 @@
     "options": {
       "A": {
         "en": "Use Amazon Bedrock Knowledge Bases.",
-        "zh": "使用Amazon Bedrock 知识库。"
+        "zh": "使用Amazon Bedrock Knowledge Bases。"
       },
       "B": {
         "en": "Choose a different FM on Amazon Bedrock.",
@@ -7701,7 +7701,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Bedrock Knowledge Bases let you index and retrieve your company’s documents at inference\ntime, injecting relevant context into the pre-trained FM’s prompts without the cost or complexity of\nre-training or fine-tuning a custom model. This retrieval-augmented approach delivers up-to-date,\ndomain-specific information in responses while keeping costs low.",
-      "zh": "Amazon Bedrock 知识库让您能够在推理时索引和检索公司的文档，在预训练的 FM 提示中注入相关上下\n文，而无需承担重新训练或微调自定义模型的成本和复杂性。这种检索增强的方法在响应中提供最新的\n特定领域信息，同时保持成本低廉。"
+      "zh": "Amazon Bedrock Knowledge Bases让您能够在推理时索引和检索公司的文档，在预训练的 FM 提示中注入相关上下\n文，而无需承担重新训练或微调自定义模型的成本和复杂性。这种检索增强的方法在响应中提供最新的\n特定领域信息，同时保持成本低廉。"
     }
   },
   {
@@ -7876,7 +7876,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Bedrock Guardrails allows you to define rules and policies that evaluate and constrain both user\ninputs and model responses. By configuring guardrails, you can prevent the generative AI model from\nproducing hallucinated or non-factual outputs, ensuring the chatbot adheres to compliance requirements\nand provides factual responses. This directly addresses the need to control hallucinations in generative AI\nsystems for regulatory compliance.",
-      "zh": "Amazon Bedrock 安全护栏功能允许您定义规则和策略，以评估和限制用户输入以及模型响应。通过配置安\n全护栏，您可以防止生成式人工智能模型生成虚构或不实的输出，确保聊天机器人符合合规要求并提供真\n实准确的响应。这直接解决了在生成式人工智能系统中控制虚构内容以满足监管合规性的需求。"
+      "zh": "Amazon Bedrock 安全Guardrails功能允许您定义规则和策略，以评估和限制用户输入以及模型响应。通过配置安\n全Guardrails，您可以防止生成式人工智能模型生成虚构或不实的输出，确保聊天机器人符合合规要求并提供真\n实准确的响应。这直接解决了在生成式人工智能系统中控制虚构内容以满足监管合规性的需求。"
     }
   },
   {
@@ -8065,11 +8065,11 @@
     "options": {
       "A": {
         "en": "Restrict access to Amazon Bedrock by using an AWS Identity and Access Management (IAM) service role.",
-        "zh": "使用 AWS 身份和访问管理 （IAM） 服务角色来限制对 Amazon Bedrock 的访问。"
+        "zh": "使用 AWS Identity and Access Management （IAM） 服务角色来限制对 Amazon Bedrock 的访问。"
       },
       "B": {
         "en": "Restrict access to Amazon Bedrock by using an AWS Identity and Access Management (IAM) resource policy.",
-        "zh": "使用 AWS 身份和访问管理 （IAM） 资源策略限制对 Amazon Bedrock 的访问。"
+        "zh": "使用 AWS Identity and Access Management （IAM） 资源策略限制对 Amazon Bedrock 的访问。"
       },
       "C": {
         "en": "Use AWS PrivateLink to connect the VPC and Amazon Bedrock.",
@@ -8077,7 +8077,7 @@
       },
       "D": {
         "en": "Use AWS Key Management Service (AWS KMS) keys to encrypt the data.",
-        "zh": "使用 AWS 密钥管理服务（AWS KMS）密钥对数据进行加密。"
+        "zh": "使用 AWS Key Management Service（AWS KMS）密钥对数据进行加密。"
       }
     },
     "section": {
@@ -8086,7 +8086,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAWS PrivateLink enables secure, private connectivity between your VPC and Amazon Bedrock without\nexposing data to the public internet, ensuring that sensitive data stays within your private network during\nfine-tuning.",
-      "zh": "AWS PrivateLink 可实现您的虚拟私有云（VPC）与 Amazon Bedrock 之间的安全私有连接，无需将数\n据暴露于公共互联网，从而确保在微调过程中敏感数据始终处于您的私有网络内。"
+      "zh": "AWS PrivateLink 可实现您的Virtual Private Cloud（VPC）与 Amazon Bedrock 之间的安全私有连接，无需将数\n据暴露于公共互联网，从而确保在微调过程中敏感数据始终处于您的私有网络内。"
     }
   },
   {
@@ -8147,7 +8147,7 @@
       },
       "C": {
         "en": "Create a Retrieval Augmented Generation (RAG) workflow by using Amazon Bedrock Knowledge Bases.",
-        "zh": "利用Amazon Bedrock 知识库创建检索增强生成（RAG）工作流。"
+        "zh": "利用Amazon Bedrock Knowledge Bases创建检索增强生成（RAG）工作流。"
       },
       "D": {
         "en": "Use Amazon Q Business to build a custom Q App.",
@@ -8160,7 +8160,7 @@
     },
     "explanation": {
       "en": "Explanation:\nA RAG workflow with Amazon Bedrock Knowledge Bases allows the chatbot to access the most recent\ncompany policy documents dynamically, ensuring responses reflect policy updates in near real time\nwithout the need to retrain or fine-tune the LLM each time content changes.",
-      "zh": "使用Amazon Bedrock 知识库的 RAG 工作流使聊天机器人能够动态访问最新的公司政策文件，确保响应能\n够近乎实时地反映政策更新，而无需每次内容变更时都重新训练或微调大语言模型。"
+      "zh": "使用Amazon Bedrock Knowledge Bases的 RAG 工作流使聊天机器人能够动态访问最新的公司政策文件，确保响应能\n够近乎实时地反映政策更新，而无需每次内容变更时都重新训练或微调大语言模型。"
     }
   },
   {
@@ -8454,7 +8454,7 @@
     "options": {
       "A": {
         "en": "Amazon Bedrock Guardrails",
-        "zh": "Amazon Bedrock 安全护栏"
+        "zh": "Amazon Bedrock 安全Guardrails"
       },
       "B": {
         "en": "Amazon Bedrock Agents",
@@ -8475,7 +8475,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Bedrock Guardrails enable you to implement safeguards that filter out harmful or inappropriate\ncontent in both user input prompts and chatbot responses, ensuring safe and compliant chatbot\ninteractions.",
-      "zh": "Amazon Bedrock 守护栏功能让您能够实施防护措施，过滤掉用户输入提示和聊天机器人回复中的有害或\n不适当内容，确保聊天机器人交互的安全合规。"
+      "zh": "Amazon Bedrock 守Guardrails功能让您能够实施防护措施，过滤掉用户输入提示和聊天机器人回复中的有害或\n不适当内容，确保聊天机器人交互的安全合规。"
     }
   },
   {
@@ -8497,7 +8497,7 @@
       },
       "C": {
         "en": "Amazon Bedrock PartyRock",
-        "zh": "Amazon贝德洛克派对摇滚"
+        "zh": "AmazonBedrockPartyRock"
       },
       "D": {
         "en": "Amazon Q Business",
@@ -8847,7 +8847,7 @@
       },
       "C": {
         "en": "Amazon Polly",
-        "zh": "Amazon波利（Amazon Polly）"
+        "zh": "AmazonPolly（Amazon Polly）"
       },
       "D": {
         "en": "Amazon OpenSearch Service",
@@ -9092,7 +9092,7 @@
       },
       "C": {
         "en": "Use model evaluation on Amazon Bedrock.",
-        "zh": "在Amazon Bedrock 上使用模型评估。"
+        "zh": "在Amazon Bedrock 上使用Model Evaluation。"
       },
       "D": {
         "en": "Use sentiment analysis on Amazon Comprehend.",
@@ -9105,7 +9105,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Bedrock provides model evaluation capabilities, allowing a team of scientists to manually assess\nand compare the outputs of different generative AI models based on defined prompts and criteria. This\nmeets the requirement for human-in-the-loop model output evaluation.",
-      "zh": "Amazon Bedrock 提供了模型评估功能，使一组科学家能够根据定义的提示和标准手动评估和比较不同生\n成式人工智能模型的输出结果。这满足了人工参与模型输出评估的需求。"
+      "zh": "Amazon Bedrock 提供了Model Evaluation功能，使一组科学家能够根据定义的提示和标准手动评估和比较不同生\n成式人工智能模型的输出结果。这满足了人工参与模型输出评估的需求。"
     }
   },
   {
@@ -9201,7 +9201,7 @@
       },
       "D": {
         "en": "Use AWS PrivateLink to configure a private connection between the company’s VPC and Amazon Bedrock.",
-        "zh": "使用 AWS PrivateLink 在公司的虚拟私有云（VPC）与 Amazon Bedrock 之间配置私有连接。"
+        "zh": "使用 AWS PrivateLink 在公司的Virtual Private Cloud（VPC）与 Amazon Bedrock 之间配置私有连接。"
       }
     },
     "section": {
@@ -9210,7 +9210,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAWS PrivateLink enables private connectivity between your VPC and Amazon Bedrock APIs without\nexposing data to the public internet, ensuring that all API calls and data transfers remain secure and\nprivate within your AWS account.",
-      "zh": "AWS PrivateLink 可在您的虚拟私有云（VPC）与 Amazon Bedrock API 之间建立私有连接，无需\n将数据暴露到公共互联网，从而确保所有 API 调用和数据传输都在您的 AWS 账户内保持安全和\n私密。"
+      "zh": "AWS PrivateLink 可在您的Virtual Private Cloud（VPC）与 Amazon Bedrock API 之间建立私有连接，无需\n将数据暴露到公共互联网，从而确保所有 API 调用和数据传输都在您的 AWS 账户内保持安全和\n私密。"
     }
   },
   {
@@ -9289,7 +9289,7 @@
     "answer": "D",
     "question": {
       "en": "A company wants to use an ML model to analyze customer reviews on social media. The model must\ndetermine if each review has a neutral, positive, or negative sentiment.\nWhich model evaluation strategy will meet these requirements?",
-      "zh": "一家公司希望使用机器学习模型来分析社交媒体上的客户评论。该模型必须判断每条评论是中性、积\n极还是消极的。\n哪种模型评估策略能满足这些要求？"
+      "zh": "一家公司希望使用机器学习模型来分析社交媒体上的客户评论。该模型必须判断每条评论是中性、积\n极还是消极的。\n哪种Model Evaluation策略能满足这些要求？"
     },
     "options": {
       "A": {
@@ -9757,11 +9757,11 @@
       },
       "C": {
         "en": "Amazon ElastiCache",
-        "zh": "Amazon弹性缓存（Amazon ElastiCache）"
+        "zh": "AmazonElastiCache（Amazon ElastiCache）"
       },
       "D": {
         "en": "Amazon Redshift",
-        "zh": "Amazon红移（Amazon Redshift）"
+        "zh": "AmazonRedshift（Amazon Redshift）"
       }
     },
     "section": {
@@ -9784,7 +9784,7 @@
     "options": {
       "A": {
         "en": "Amazon Polly",
-        "zh": "Amazon波利（Amazon Polly）"
+        "zh": "AmazonPolly（Amazon Polly）"
       },
       "B": {
         "en": "Amazon Comprehend",
@@ -9827,7 +9827,7 @@
       },
       "C": {
         "en": "AWS Cloud Formation",
-        "zh": "AWS 云形成服务"
+        "zh": "AWS CloudFormation服务"
       },
       "D": {
         "en": "Amazon Comprehend",
@@ -9875,7 +9875,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Bedrock Guardrails provide configurable safeguards that enforce standard safety rules on large\nlanguage models (LLMs) with minimal effort, making it easy to ensure safe and compliant AI application\ndevelopment.",
-      "zh": "Amazon Bedrock 安全护栏提供了可配置的防护措施，能够以最小的努力对大型语言模型（LLM）实施\n标准的安全规则，从而轻松确保人工智能应用程序开发的安全性和合规性。"
+      "zh": "Amazon Bedrock 安全Guardrails提供了可配置的防护措施，能够以最小的努力对大型语言模型（LLM）实施\n标准的安全规则，从而轻松确保人工智能应用程序开发的安全性和合规性。"
     }
   },
   {
@@ -9928,7 +9928,7 @@
       },
       "B": {
         "en": "Use Amazon Bedrock Guardrails content filters and denied topics.",
-        "zh": "使用Amazon Bedrock 安全护栏内容过滤器和禁止话题。"
+        "zh": "使用Amazon Bedrock 安全Guardrails内容过滤器和禁止话题。"
       },
       "C": {
         "en": "Change the FM to a more secure FM.",
@@ -10002,7 +10002,7 @@
       },
       "C": {
         "en": "Knowledge Bases",
-        "zh": "知识库"
+        "zh": "Knowledge Bases"
       },
       "D": {
         "en": "Agents",
@@ -10764,7 +10764,7 @@
     "options": {
       "A": {
         "en": "Enable AWS Key Management Service (AWS KMS) keys for the Amazon Q Business Enterprise index.",
-        "zh": "为 Amazon Q 商业版企业索引启用 AWS 密钥管理服务（AWS KMS）密钥。"
+        "zh": "为 Amazon Q 商业版企业索引启用 AWS Key Management Service（AWS KMS）密钥。"
       },
       "B": {
         "en": "Set up cross-account access to the Amazon Q index.",
@@ -10780,7 +10780,7 @@
       },
       "E": {
         "en": "Configure AWS Identity and Access Management (IAM) for authentication.",
-        "zh": "配置 AWS 身份和访问管理（IAM）以进行身份验证。"
+        "zh": "配置 AWS Identity and Access Management（IAM）以进行身份验证。"
       }
     },
     "section": {
@@ -10789,7 +10789,7 @@
     },
     "explanation": {
       "en": "Explanation:\nEnabling AWS KMS keys ensures encryption of data at rest for the Amazon Q Business Enterprise index,\nprotecting sensitive data.\nConfiguring IAM provides secure authentication and access control, ensuring only authorized users and\napplications can access the data.",
-      "zh": "启用 AWS KMS 密钥可确保对 Amazon Q Business Enterprise 索引中的静态数据进行加密，从而保护敏感数\n据。\n配置身份和访问管理（IAM）可提供安全的身份验证和访问控制，确保只有经过授权的用户和应用程序\n能够访问数据。"
+      "zh": "启用 AWS KMS 密钥可确保对 Amazon Q Business Enterprise 索引中的静态数据进行加密，从而保护敏感数\n据。\n配置Identity and Access Management（IAM）可提供安全的身份验证和访问控制，确保只有经过授权的用户和应用程序\n能够访问数据。"
     }
   },
   {
@@ -10807,7 +10807,7 @@
       },
       "B": {
         "en": "Amazon CloudWatch",
-        "zh": "Amazon云监控（Amazon CloudWatch）"
+        "zh": "AmazonCloudWatch（Amazon CloudWatch）"
       },
       "C": {
         "en": "AWS CloudTrail",
@@ -11056,7 +11056,7 @@
       },
       "B": {
         "en": "Adopt a distributed inference approach by using multiple smaller models across multiple Availability Zones.",
-        "zh": "采用分布式推理方法，在多个可用区使用多个较小的模型。"
+        "zh": "采用分布式推理方法，在多个Availability Zone使用多个较小的模型。"
       },
       "C": {
         "en": "Adopt a hybrid strategy by deploying the model on premises and storing the data on AWS.",
@@ -11301,7 +11301,7 @@
       },
       "B": {
         "en": "A process by which large language models (LLMs) reference external authoritative knowledge bases to enhance the relevance and accuracy of LLM responses without re-training",
-        "zh": "一种大型语言模型（LLM）引用外部权威知识库以增强其响应的相关性和准确性而不重新训练的过程"
+        "zh": "一种大型语言模型（LLM）引用外部权威Knowledge Bases以增强其响应的相关性和准确性而不重新训练的过程"
       },
       "C": {
         "en": "A process that limits large language models (LLMs) exclusively to their original training data to improve response speed for business applications without re-training",
@@ -11414,7 +11414,7 @@
       },
       "D": {
         "en": "Compatibility with Amazon Bedrock Guardrails",
-        "zh": "与Amazon Bedrock 安全护栏的兼容性"
+        "zh": "与Amazon Bedrock 安全Guardrails的兼容性"
       }
     },
     "section": {
@@ -11493,7 +11493,7 @@
     },
     "explanation": {
       "en": "Explanation:\nApplication guardrails in Amazon Q Business allow organizations to control and restrict the topics and\ntypes of interactions the AI assistant can respond to, ensuring conversations remain within company-\napproved boundaries.",
-      "zh": "Amazon Q Business 中的应用程序防护栏使组织能够控制和限制 AI 助手可以响应的主题和交互类型，确\n保对话始终在公司批准的范围内进行。"
+      "zh": "Amazon Q Business 中的应用程序防Guardrails使组织能够控制和限制 AI 助手可以响应的主题和交互类型，确\n保对话始终在公司批准的范围内进行。"
     }
   },
   {
@@ -11725,11 +11725,11 @@
       },
       "C": {
         "en": "Knowledge Bases",
-        "zh": "知识库"
+        "zh": "Knowledge Bases"
       },
       "D": {
         "en": "Guardrails",
-        "zh": "护栏"
+        "zh": "Guardrails"
       }
     },
     "section": {
@@ -11970,7 +11970,7 @@
       },
       "C": {
         "en": "Amazon Bedrock PartyRock",
-        "zh": "Amazon贝德罗克派对摇滚"
+        "zh": "AmazonBedrockPartyRock"
       },
       "D": {
         "en": "Amazon Q Developer",
@@ -12202,7 +12202,7 @@
     "answer": "C",
     "question": {
       "en": "A company trains image and text generation models on Amazon SageMaker AI. The company releases\nthe models by using Amazon Bedrock. The company must retain a tamper-proof, queryable record of\nevery API call from SageMaker AI, Amazon Bedrock, and AWS Identity and Access Management (IAM).\nWhich AWS service will meet these requirements?",
-      "zh": "一家公司在Amazon的 SageMaker AI 上训练图像和文本生成模型。该公司通过使用Amazon Bedrock 发布这\n些模型。该公司必须保留来自 SageMaker AI、Amazon Bedrock 以及 AWS 身份和访问管理（IAM）的每一\n个 API 调用的防篡改且可查询的记录。\n哪种 AWS 服务能满足这些要求？"
+      "zh": "一家公司在Amazon的 SageMaker AI 上训练图像和文本生成模型。该公司通过使用Amazon Bedrock 发布这\n些模型。该公司必须保留来自 SageMaker AI、Amazon Bedrock 以及 AWS Identity and Access Management（IAM）的每一\n个 API 调用的防篡改且可查询的记录。\n哪种 AWS 服务能满足这些要求？"
     },
     "options": {
       "A": {
@@ -12272,12 +12272,12 @@
     "answer": "C",
     "question": {
       "en": "A company is building a custom AI solution in Amazon SageMaker Studio to analyze financial transactions\nfor fraudulent activity in real time. The company needs to ensure that the connectivity from SageMaker\nStudio to Amazon Bedrock traverses the company’s VPC.\nWhich solution meets these requirements?",
-      "zh": "一家公司正在Amazon SageMaker Studio 中构建一个定制的人工智能解决方案，用于实时分析金融交易中的\n欺诈行为。该公司需要确保从 SageMaker Studio 到Amazon Bedrock 的连接通过公司的虚拟私有云（VPC）\n进行。\n哪种解决方案符合这些要求？"
+      "zh": "一家公司正在Amazon SageMaker Studio 中构建一个定制的人工智能解决方案，用于实时分析金融交易中的\n欺诈行为。该公司需要确保从 SageMaker Studio 到Amazon Bedrock 的连接通过公司的Virtual Private Cloud（VPC）\n进行。\n哪种解决方案符合这些要求？"
     },
     "options": {
       "A": {
         "en": "Configure AWS Identity and Access Management (IAM) roles and policies for SageMaker Studio to access Amazon Bedrock.",
-        "zh": "为 SageMaker Studio 配置 AWS 身份和访问管理（IAM）角色和策略，以访问 Amazon Bedrock。"
+        "zh": "为 SageMaker Studio 配置 AWS Identity and Access Management（IAM）角色和策略，以访问 Amazon Bedrock。"
       },
       "B": {
         "en": "Configure Amazon Macie to proxy requests from SageMaker Studio to Amazon Bedrock.",
@@ -12342,7 +12342,7 @@
     "answer": "C",
     "question": {
       "en": "Which AI technique combines large language models (LLMs) with external knowledge bases to improve\nresponse accuracy?",
-      "zh": "哪种人工智能技术将大型语言模型（LLM）与外部知识库相结合以提高响应准确性？"
+      "zh": "哪种人工智能技术将大型语言模型（LLM）与外部Knowledge Bases相结合以提高响应准确性？"
     },
     "options": {
       "A": {
@@ -12705,11 +12705,11 @@
       },
       "C": {
         "en": "AWS Identity and Access Management (IAM)",
-        "zh": "Amazon网络服务身份和访问管理（IAM）"
+        "zh": "Amazon网络服务Identity and Access Management（IAM）"
       },
       "D": {
         "en": "Amazon Redshift",
-        "zh": "Amazon红移（Amazon Redshift）"
+        "zh": "AmazonRedshift（Amazon Redshift）"
       }
     },
     "section": {
@@ -12718,7 +12718,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAWS Identity and Access Management (IAM) enables fine-grained access control by defining users, roles,\nand permissions, ensuring that only authorized personnel can access model training data.",
-      "zh": "AWS 身份和访问管理（IAM）通过定义用户、角色和权限来实现细粒度的访问控制，确保只有授权人员能\n够访问模型训练数据。"
+      "zh": "AWS Identity and Access Management（IAM）通过定义用户、角色和权限来实现细粒度的访问控制，确保只有授权人员能\n够访问模型训练数据。"
     }
   },
   {
@@ -12767,7 +12767,7 @@
     "options": {
       "A": {
         "en": "Amazon Lex",
-        "zh": "Amazon莱克斯"
+        "zh": "AmazonLex"
       },
       "B": {
         "en": "Amazon SageMaker Unified Studio",
@@ -12775,7 +12775,7 @@
       },
       "C": {
         "en": "Amazon Bedrock PartyRock",
-        "zh": "Amazon贝德罗克派对摇滚"
+        "zh": "AmazonBedrockPartyRock"
       },
       "D": {
         "en": "Amazon Q Developer",
@@ -12823,7 +12823,7 @@
     },
     "explanation": {
       "en": "Explanation:\nAmazon Bedrock Guardrails allows you to define and enforce content policies, such as blocking or filtering\nresponses to sensitive topics like politics, ensuring the model does not return prohibited outputs.",
-      "zh": "Amazon Bedrock 安全护栏功能让您能够定义并执行内容策略，例如屏蔽或过滤有关政治等敏感话题的回复，\n确保模型不会返回被禁止的内容。"
+      "zh": "Amazon Bedrock 安全Guardrails功能让您能够定义并执行内容策略，例如屏蔽或过滤有关政治等敏感话题的回复，\n确保模型不会返回被禁止的内容。"
     }
   },
   {
@@ -12832,7 +12832,7 @@
     "answer": "B",
     "question": {
       "en": "A company wants to use its documents as a knowledge base for a large language model (LLM) in a\nRetrieval Augmented Generation (RAG) solution.\nWhich solution will meet these requirements?",
-      "zh": "一家公司希望将其文档用作检索增强生成（RAG）解决方案中大型语言模型（LLM）的知识库。\n哪种解决方案能满足这些要求？"
+      "zh": "一家公司希望将其文档用作检索增强生成（RAG）解决方案中大型语言模型（LLM）的Knowledge Bases。\n哪种解决方案能满足这些要求？"
     },
     "options": {
       "A": {
@@ -12884,7 +12884,7 @@
       },
       "D": {
         "en": "Amazon Polly",
-        "zh": "Amazon波利（Amazon Polly）"
+        "zh": "AmazonPolly（Amazon Polly）"
       }
     },
     "section": {
@@ -12946,11 +12946,11 @@
       },
       "B": {
         "en": "Knowledge Bases",
-        "zh": "知识库"
+        "zh": "Knowledge Bases"
       },
       "C": {
         "en": "Model evaluation",
-        "zh": "模型评估"
+        "zh": "Model Evaluation"
       },
       "D": {
         "en": "Cross-region inference",
@@ -13051,7 +13051,7 @@
       },
       "B": {
         "en": "The guardrails of the LLM are not configured properly.",
-        "zh": "大语言模型的防护栏没有正确配置。"
+        "zh": "大语言模型的防Guardrails没有正确配置。"
       },
       "C": {
         "en": "The LLM has security vulnerabilities.",
@@ -13203,7 +13203,7 @@
       },
       "D": {
         "en": "Model evaluation",
-        "zh": "模型评估"
+        "zh": "Model Evaluation"
       }
     },
     "section": {
@@ -13256,7 +13256,7 @@
     "answer": "C",
     "question": {
       "en": "A company is building a conversational AI assistant. The company plans to use Amazon Bedrock\nGuardrails to prevent users from attempting to bypass the AI assistant’s built-in safety capabilities.\nWhich type of Bedrock Guardrail policy will meet this requirement?",
-      "zh": "一家公司正在开发一款对话式人工智能助手。该公司计划使用Amazon Bedrock 安全防护措施来防止\n用户试图绕过该人工智能助手内置的安全功能。\n哪种类型的“基岩护栏”策略能满足这一要求？"
+      "zh": "一家公司正在开发一款对话式人工智能助手。该公司计划使用Amazon Bedrock 安全防护措施来防止\n用户试图绕过该人工智能助手内置的安全功能。\n哪种类型的“基岩Guardrails”策略能满足这一要求？"
     },
     "options": {
       "A": {
@@ -13282,7 +13282,7 @@
     },
     "explanation": {
       "en": "Explanation:\nPrompt attack policies in Amazon Bedrock Guardrails are designed to detect and block attempts to\nmanipulate the model into ignoring or bypassing its built-in safety instructions.",
-      "zh": "Amazon Bedrock 安全护栏中的即时攻击策略旨在检测并阻止试图操纵模型以忽略或绕过其内置安全\n指令的行为。"
+      "zh": "Amazon Bedrock 安全Guardrails中的即时攻击策略旨在检测并阻止试图操纵模型以忽略或绕过其内置安全\n指令的行为。"
     }
   },
   {
@@ -13308,7 +13308,7 @@
       },
       "D": {
         "en": "Static knowledge base",
-        "zh": "静态知识库"
+        "zh": "静态Knowledge Bases"
       }
     },
     "section": {
@@ -13471,11 +13471,11 @@
     "options": {
       "A": {
         "en": "Knowledge Bases",
-        "zh": "知识库"
+        "zh": "Knowledge Bases"
       },
       "B": {
         "en": "Guardrails",
-        "zh": "护栏"
+        "zh": "Guardrails"
       },
       "C": {
         "en": "Playgrounds",
@@ -13549,7 +13549,7 @@
       },
       "C": {
         "en": "Configure Guardrails for Amazon Bedrock to filter harmful content.",
-        "zh": "为Amazon Bedrock 配置防护栏以过滤有害内容。"
+        "zh": "为Amazon Bedrock 配置防Guardrails以过滤有害内容。"
       },
       "D": {
         "en": "Train a custom model according to the company’s responsible AI policies.",
@@ -13562,7 +13562,7 @@
     },
     "explanation": {
       "en": "Explanation:\nGuardrails for Amazon Bedrock provides content filters that can detect and block harmful model inputs and\noutputs across categories including hate, insults, sexual content, and violence.",
-      "zh": "Amazon Bedrock 的防护栏提供内容过滤器，能够检测并阻止包括仇恨、侮辱、色情内容和暴力在内的各类有\n害模型输入和输出。"
+      "zh": "Amazon Bedrock 的防Guardrails提供内容过滤器，能够检测并阻止包括仇恨、侮辱、色情内容和暴力在内的各类有\n害模型输入和输出。"
     }
   },
   {
@@ -13716,7 +13716,7 @@
     "options": {
       "A": {
         "en": "Set guardrails on the LLM prompt template.",
-        "zh": "在 LLM 提示模板上设置防护栏。"
+        "zh": "在 LLM 提示模板上设置防Guardrails。"
       },
       "B": {
         "en": "Write custom application logic to identify questions about other topics.",
@@ -13737,7 +13737,7 @@
     },
     "explanation": {
       "en": "Explanation:\nSetting guardrails on the prompt template is the least-overhead way to constrain the chatbot to product-\nrelated topics by defining allowed behavior and preventing responses outside the intended scope.",
-      "zh": "在提示模板上设置防护栏是限制聊天机器人仅讨论产品相关主题的开销最小的方法，通过定义允许的行\n为并防止出现超出预期范围的回复来实现。"
+      "zh": "在提示模板上设置防Guardrails是限制聊天机器人仅讨论产品相关主题的开销最小的方法，通过定义允许的行\n为并防止出现超出预期范围的回复来实现。"
     }
   },
   {
@@ -14611,7 +14611,7 @@
       },
       "B": {
         "en": "Amazon Bedrock Knowledge Bases",
-        "zh": "Amazon Bedrock 知识库"
+        "zh": "Amazon Bedrock Knowledge Bases"
       },
       "C": {
         "en": "Amazon Bedrock prompt router",
@@ -14676,7 +14676,7 @@
     "answer": "D",
     "question": {
       "en": "A company is using Retrieval Augmented Generation (RAG) in its generative AI (GenAI) application. The\ncompany wants to use Amazon Bedrock Knowledge Bases evaluations to measure how well responses\navoid hallucination based on the retrieved texts.\nWhich metric meets these requirements?",
-      "zh": "一家公司正在其生成式人工智能（GenAI）应用中使用检索增强生成（RAG）。这个\n公司希望利用 Amazon Bedrock 知识库的评估功能，来衡量回复在基于检索文本时避免幻觉的效果如何。\n哪个指标符合这些要求？"
+      "zh": "一家公司正在其生成式人工智能（GenAI）应用中使用检索增强生成（RAG）。这个\n公司希望利用 Amazon Bedrock Knowledge Bases的评估功能，来衡量回复在基于检索文本时避免幻觉的效果如何。\n哪个指标符合这些要求？"
     },
     "options": {
       "A": {
