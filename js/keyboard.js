@@ -1,12 +1,28 @@
 /**
  * keyboard.js - 键盘导航
- * 左右键切换题目
  */
 
 document.addEventListener('keydown', (e) => {
-  // 如果焦点在输入框等，不处理
-  const tag = document.activeElement.tagName;
-  if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+  const active = document.activeElement;
+  const tag = active.tagName;
+  if (e.isComposing || e.ctrlKey || e.metaKey || e.altKey || active.isContentEditable || tag === 'SELECT' || tag === 'TEXTAREA') return;
+
+  if (/^[1-5]$/.test(e.key)) {
+    if (e.repeat || e.shiftKey || (tag === 'INPUT' && !active.closest('#options'))) return;
+    const letter = 'ABCDE'[Number(e.key) - 1];
+    const input = document.querySelector(`#options input[value="${letter}"]:enabled`);
+    if (!input) return;
+
+    const q = App.getCurrentQuestion();
+    if (!q || Storage.getAnswer(q.id)) return;
+    e.preventDefault();
+    // 复用鼠标选择逻辑，多选题选满后再提交。
+    input.click();
+    if (App.selected.size === q.answer.length) App.submitAnswer();
+    return;
+  }
+
+  if (tag === 'INPUT') return;
 
   switch (e.key) {
     case 'ArrowLeft':
