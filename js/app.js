@@ -350,6 +350,7 @@ const App = {
       let classes = 'nav-item';
       if (isCurrent) classes += ' current';
       if (answered) classes += ' answered';
+      if (answered?.correct === false) classes += ' incorrect';
       if (isFav) classes += ' favorited';
 
       return `<button class="${classes}" data-qid="${q.id}" title="Q${q.id}">${q.id}</button>`;

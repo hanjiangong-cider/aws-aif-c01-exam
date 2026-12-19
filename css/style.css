@@ -220,6 +220,18 @@ body {
   background: linear-gradient(135deg, var(--success) 50%, var(--star) 50%);
 }
 
+.nav-item.answered.incorrect {
+  background: #dc2626;
+}
+
+.nav-item.incorrect.current {
+  box-shadow: 0 0 0 2px var(--danger-light);
+}
+
+.nav-item.incorrect.favorited {
+  background: linear-gradient(135deg, #dc2626 78%, var(--star) 78%);
+}
+
 /* ===== 主内容区 ===== */
 .main {
   flex: 1;
