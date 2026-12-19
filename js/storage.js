@@ -5,6 +5,8 @@
 
 const Storage = {
   KEYS: {
+    MISTAKES: 'aif_mistakes',
+    ROUND: 'aif_training_round',
     ANSWERS: 'aif_answers',      // {questionId: {selected: "A", correct: true, answeredAt: timestamp}}
     FAVORITES: 'aif_favorites',   // [questionId, ...]
     LANG: 'aif_lang',             // "zh" | "en"
@@ -42,7 +44,23 @@ const Storage = {
     return this.get(this.KEYS.ANSWERS, {});
   },
 
+  getMistakes() {
+    const counts = this.get(this.KEYS.MISTAKES, {});
+    // 旧版本只有最后一次作答。重置前保留这次错误。
+    for (const [id, answer] of Object.entries(this.getAnswers())) {
+      if (answer.correct === false && !counts[id]) counts[id] = 1;
+    }
+    return counts;
+  },
+
+  recordMistake(id) {
+    const counts = this.getMistakes();
+    counts[id] = (counts[id] || 0) + 1;
+    this.set(this.KEYS.MISTAKES, counts);
+  },
+
   saveAnswer(questionId, selected, isCorrect) {
+    if (!isCorrect) this.recordMistake(questionId);
     const answers = this.getAnswers();
     answers[questionId] = {
       selected: selected,
@@ -54,6 +72,9 @@ const Storage = {
 
   removeAnswer(questionId) {
     const answers = this.getAnswers();
+    if (answers[questionId]?.correct === false) {
+      this.set(this.KEYS.MISTAKES, this.getMistakes());
+    }
     delete answers[questionId];
     this.set(this.KEYS.ANSWERS, answers);
   },
@@ -124,6 +145,8 @@ const Storage = {
 
   // ===== 清空所有 =====
   clearAll() {
+    this.remove(this.KEYS.MISTAKES);
+    this.remove(this.KEYS.ROUND);
     this.remove(this.KEYS.ANSWERS);
     this.remove(this.KEYS.FAVORITES);
     this.remove(this.KEYS.LAST_QUESTION);

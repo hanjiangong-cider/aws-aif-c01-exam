@@ -655,3 +655,18 @@ body {
 .question-nav::-webkit-scrollbar-thumb:hover {
   background: rgba(255,255,255,0.3);
 }
+
+#training-panel:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  background: #e0edff;
+  color: var(--primary-dark);
+  font-size: 14px;
+  line-height: 1.7;
+}

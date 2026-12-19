@@ -49,8 +49,66 @@ const App = {
     console.log(`Loaded ${this.questions.length} questions`);
   },
 
+  round: null,
+
+  currentAnswer() {
+    return this.round ? this.round.answers[this.currentIdx] : Storage.getAnswer(this.getCurrentId());
+  },
+
+  startTraining(restart = false) {
+    const counts = Storage.getMistakes();
+    const ids = this.questions.map(q => q.id).filter(id => counts[id]);
+    if (!ids.length) {
+      alert(I18n.t('noMistakes'));
+      return;
+    }
+    let round = Storage.get(Storage.KEYS.ROUND, null);
+    if (restart && round && Object.keys(round.answers).length < round.order.length &&
+        !confirm(I18n.t('restartRound'))) return;
+
+    // 题库和错题集合未变时可续练。每个位置独立保存答案，即使题号相同。
+    const pool = new Set(round?.order);
+    if (restart || pool.size !== ids.length || ids.some(id => !pool.has(id))) {
+      const order = [];
+      // 每题最多练三次，按剩余次数加权抽取，有其他选择时不连出同题。
+      const remaining = new Map(ids.map(id => [id, Math.min(3, counts[id])]));
+      while (remaining.size) {
+        const skip = remaining.size > 1 ? order.at(-1) : null;
+        let weight = 0;
+        for (const [id, times] of remaining) {
+          if (id !== skip) weight += times;
+        }
+        let pick = Math.random() * weight;
+        for (const [id, times] of remaining) {
+          if (id === skip) continue;
+          pick -= times;
+          if (pick >= 0) continue;
+          order.push(id);
+          if (times === 1) remaining.delete(id);
+          else remaining.set(id, times - 1);
+          break;
+        }
+      }
+      round = { order, answers: {}, index: 0 };
+    }
+    this.round = round;
+    this.filter = 'training';
+    this.filteredIds = round.order;
+    this.highlightFilter();
+    this.goToIndex(round.index);
+    this.updateStats();
+    document.getElementById('sidebar').classList.remove('open');
+  },
+
+  highlightFilter() {
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.id === 'filter-' + this.filter);
+    });
+  },
+
   // ===== 筛选 =====
   applyFilter() {
+    this.round = null;
     if (this.filter === 'all') {
       this.filteredIds = this.questions.map(q => q.id);
     } else if (this.filter === 'fav') {
@@ -71,10 +129,7 @@ const App = {
       this.filteredIds = this.questions.map(q => q.id);
     }
 
-    // 更新筛选按钮
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.classList.toggle('active', btn.id === 'filter-' + this.filter);
-    });
+    this.highlightFilter();
 
     Storage.setFilter(this.filter);
   },
@@ -103,7 +158,12 @@ const App = {
     this.currentIdx = idx;
     this.selected.clear();
     this.render();
-    Storage.setLastQuestion(this.getCurrentId());
+    if (this.round) {
+      this.round.index = idx;
+      Storage.set(Storage.KEYS.ROUND, this.round);
+    } else {
+      Storage.setLastQuestion(this.getCurrentId());
+    }
   },
 
   next() {
@@ -133,7 +193,10 @@ const App = {
     if (!q) return;
 
     // 题号
-    document.getElementById('current-num').textContent = q.id;
+    document.getElementById('training-panel').hidden = !this.round;
+    document.getElementById('current-num').textContent = this.round ? this.currentIdx + 1 : q.id;
+    document.getElementById('total-num').textContent = this.round ? this.filteredIds.length : this.questions.length;
+    if (this.round) this.updateStats();
 
     // 题型标签
     const metaEl = document.getElementById('question-meta');
@@ -155,8 +218,9 @@ const App = {
     // 题干
     document.getElementById('question-text').textContent = q.question[this.lang];
 
-    // 选项
-    this.renderOptions(q);
+    const savedAnswer = this.currentAnswer();
+    if (savedAnswer) savedAnswer.selected.split('').forEach(l => this.selected.add(l));
+    this.renderOptions(q, !!savedAnswer);
 
     // 收藏按钮
     const favBtn = document.getElementById('fav-btn');
@@ -165,11 +229,7 @@ const App = {
     favBtn.firstChild.textContent = isFav ? '★ ' : '☆ ';
 
     // 检查是否已答过
-    const savedAnswer = Storage.getAnswer(q.id);
     if (savedAnswer) {
-      // 恢复选中状态
-      savedAnswer.selected.split('').forEach(l => this.selected.add(l));
-      this.renderOptions(q);
       this.showResult(q, savedAnswer.selected, savedAnswer.correct);
     } else {
       // 隐藏解析
@@ -186,7 +246,7 @@ const App = {
     this.renderNav();
   },
 
-  renderOptions(q) {
+  renderOptions(q, disabled) {
     const optionsEl = document.getElementById('options');
     const inputType = q.type === 'multiple' ? 'checkbox' : 'radio';
     const name = `q${q.id}`;
@@ -195,7 +255,7 @@ const App = {
       <label class="option" data-letter="${letter}">
         <input type="${inputType}" name="${name}" value="${letter}"
           ${this.selected.has(letter) ? 'checked' : ''}
-          ${Storage.getAnswer(q.id) ? 'disabled' : ''}>
+          ${disabled ? 'disabled' : ''}>
         <span class="option-label">
           <span class="option-letter">${letter}.</span>
           ${text[this.lang] || text.en || text.zh}
@@ -225,6 +285,7 @@ const App = {
   submitAnswer() {
     const q = this.getCurrentQuestion();
 
+    if (!q || this.currentAnswer()) return;
     if (this.selected.size === 0) {
       alert(this.lang === 'zh' ? '请选择答案' : 'Please select an answer');
       return;
@@ -235,7 +296,13 @@ const App = {
     const isCorrect = selectedStr === correctStr;
 
     // 保存
-    Storage.saveAnswer(q.id, selectedStr, isCorrect);
+    if (this.round) {
+      this.round.answers[this.currentIdx] = { selected: selectedStr, correct: isCorrect };
+      if (!isCorrect) Storage.recordMistake(q.id);
+      Storage.set(Storage.KEYS.ROUND, this.round);
+    } else {
+      Storage.saveAnswer(q.id, selectedStr, isCorrect);
+    }
 
     // 显示结果
     this.showResult(q, selectedStr, isCorrect);
@@ -296,7 +363,12 @@ const App = {
     const q = this.getCurrentQuestion();
     if (!confirm(I18n.t('confirmReset'))) return;
 
-    Storage.removeAnswer(q.id);
+    if (this.round) {
+      delete this.round.answers[this.currentIdx];
+      Storage.set(Storage.KEYS.ROUND, this.round);
+    } else {
+      Storage.removeAnswer(q.id);
+    }
     this.selected.clear();
     this.render();
     this.updateStats();
@@ -327,11 +399,25 @@ const App = {
   // ===== 统计 =====
   updateStats() {
     const stats = Storage.getStats();
+    const total = this.round ? this.round.order.length : this.questions.length;
+    document.getElementById('stat-total').textContent = total;
+    if (this.round) {
+      const results = Object.values(this.round.answers);
+      stats.answered = results.length;
+      const correct = results.filter(a => a.correct).length;
+      stats.rate = Math.round(100 * correct / (results.length || 1));
+      const id = this.getCurrentId();
+      const count = Storage.getMistakes()[id];
+      const done = results.length === total;
+      document.getElementById('training-info').textContent = this.lang === 'zh'
+        ? `原题 ${id} · 累计错 ${count} 次 · ${done ? '本轮完成' : '本轮答对'} ${correct}/${total}`
+        : `Q${id} · Mistakes: ${count} · ${done ? 'Finished' : 'Correct'} ${correct}/${total}`;
+    }
     document.getElementById('stat-answered').textContent = stats.answered;
     document.getElementById('stat-rate').textContent = stats.rate + '%';
     document.getElementById('stat-fav').textContent = stats.favorites;
 
-    const pct = (stats.answered / this.questions.length * 100).toFixed(1);
+    const pct = (stats.answered / total * 100).toFixed(1);
     document.getElementById('progress-fill').style.width = pct + '%';
   },
 
@@ -342,10 +428,11 @@ const App = {
     const favs = Storage.getFavorites();
     const currentId = this.getCurrentId();
 
-    navGrid.innerHTML = this.questions.map(q => {
-      const answered = answers[q.id];
-      const isFav = favs.includes(q.id);
-      const isCurrent = q.id === currentId;
+    const ids = this.round ? this.round.order : this.questions.map(q => q.id);
+    navGrid.innerHTML = ids.map((id, index) => {
+      const answered = this.round ? this.round.answers[index] : answers[id];
+      const isFav = favs.includes(id);
+      const isCurrent = this.round ? index === this.currentIdx : id === currentId;
 
       let classes = 'nav-item';
       if (isCurrent) classes += ' current';
@@ -353,19 +440,20 @@ const App = {
       if (answered?.correct === false) classes += ' incorrect';
       if (isFav) classes += ' favorited';
 
-      return `<button class="${classes}" data-qid="${q.id}" title="Q${q.id}">${q.id}</button>`;
+      return `<button class="${classes}" data-qid="${id}" title="Q${id}">${this.round ? index + 1 : id}</button>`;
     }).join('');
 
     // 绑定点击
-    navGrid.querySelectorAll('.nav-item').forEach(btn => {
+    navGrid.querySelectorAll('.nav-item').forEach((btn, index) => {
       btn.addEventListener('click', () => {
         const qid = parseInt(btn.dataset.qid);
         // 如果不在当前筛选范围，切回全部
-        if (this.filteredIds.indexOf(qid) < 0) {
+        if (!this.round && this.filteredIds.indexOf(qid) < 0) {
           this.filter = 'all';
           this.applyFilter();
         }
-        this.goToQuestion(qid);
+        if (this.round) this.goToIndex(index);
+        else this.goToQuestion(qid);
         // 滚动到顶部
         window.scrollTo({ top: 0, behavior: 'smooth' });
         // 移动端关闭侧边栏
@@ -400,21 +488,27 @@ const App = {
     document.getElementById('prev-btn').addEventListener('click', () => this.prev());
     document.getElementById('next-btn').addEventListener('click', () => this.next());
 
+    document.getElementById('filter-training').addEventListener('click', () => this.startTraining());
+    document.getElementById('new-round').addEventListener('click', () => this.startTraining(true));
+
     // 筛选
     document.getElementById('filter-all').addEventListener('click', () => {
       this.filter = 'all';
       this.applyFilter();
       this.goToIndex(0);
+      this.updateStats();
     });
     document.getElementById('filter-fav').addEventListener('click', () => {
       this.filter = 'fav';
       this.applyFilter();
       this.goToIndex(0);
+      this.updateStats();
     });
     document.getElementById('filter-wrong').addEventListener('click', () => {
       this.filter = 'wrong';
       this.applyFilter();
       this.goToIndex(0);
+      this.updateStats();
     });
 
     // 移动端菜单

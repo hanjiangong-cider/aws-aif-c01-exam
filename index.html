@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AIF-C01 AWS Certified AI Practitioner 题库</title>
   <meta name="description" content="AWS Certified AI Practitioner (AIF-C01) exam practice - 452 questions bilingual">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=training1">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
 </head>
 <body>
@@ -41,6 +41,7 @@
         <button class="filter-btn active" id="filter-all" data-i18n="showAll">显示全部</button>
         <button class="filter-btn" id="filter-fav" data-i18n="showFav">只看收藏</button>
         <button class="filter-btn" id="filter-wrong" data-i18n="showWrong">只看错题</button>
+        <button class="filter-btn" id="filter-training" data-i18n="training">错题训练</button>
       </div>
 
       <!-- 题号导航 -->
@@ -73,6 +74,12 @@
 
       <!-- 内容区 -->
       <main class="content">
+        <section id="training-panel" hidden>
+          <div><strong data-i18n="training">错题训练</strong> · <span id="training-info" aria-live="polite"></span>
+            <div data-i18n="trainingHint">按累计错误次数混排，训练不改变原答题记录。</div>
+          </div>
+          <button class="btn btn-secondary" id="new-round" data-i18n="newRound">重新混排</button>
+        </section>
         <div class="question-card" id="question-card">
           <div class="question-meta" id="question-meta"></div>
           <div class="question-text" id="question-text"></div>
@@ -101,9 +108,9 @@
     </div>
   </div>
 
-  <script src="js/storage.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/app.js"></script>
-  <script src="js/keyboard.js"></script>
+  <script src="js/storage.js?v=training1"></script>
+  <script src="js/i18n.js?v=training1"></script>
+  <script src="js/app.js?v=training1"></script>
+  <script src="js/keyboard.js?v=training1"></script>
 </body>
 </html>

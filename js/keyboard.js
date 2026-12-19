@@ -14,7 +14,7 @@ document.addEventListener('keydown', (e) => {
     if (!input) return;
 
     const q = App.getCurrentQuestion();
-    if (!q || Storage.getAnswer(q.id)) return;
+    if (!q || App.currentAnswer()) return;
     e.preventDefault();
     // 复用鼠标选择逻辑，多选题选满后再提交。
     input.click();
