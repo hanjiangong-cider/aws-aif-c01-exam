@@ -22,13 +22,17 @@ document.addEventListener('keydown', (e) => {
     return;
   }
 
-  if (tag === 'INPUT') return;
+  if (tag === 'INPUT' && !(/^[qe]$/i.test(e.key) && active.closest('#options'))) return;
 
   switch (e.key) {
+    case 'q':
+    case 'Q':
     case 'ArrowLeft':
       e.preventDefault();
       App.prev();
       break;
+    case 'e':
+    case 'E':
     case 'ArrowRight':
       e.preventDefault();
       App.next();
